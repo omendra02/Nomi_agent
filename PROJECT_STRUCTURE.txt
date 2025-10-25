@@ -1,0 +1,78 @@
+Nomi Agent - Project Structure
+================================
+
+📁 /Users/facets/Documents/Nomi_agent/
+│
+├── 🔧 Configuration Files
+│   ├── .env                        ✅ Your Azure OpenAI credentials (configured)
+│   ├── .env.example                📋 Template for configuration
+│   ├── .gitignore                  🔒 Keeps secrets private
+│   ├── config.py                   ⚙️  Configuration loader (Azure + Anthropic support)
+│   └── requirements.txt            📦 Python dependencies
+│
+├── 🤖 Core Nomi System
+│   ├── nomi.py                     🎯 Main CLI interface (START HERE!)
+│   ├── nomi_core.py                🧠 AI conversation engine (Azure + Claude)
+│   ├── task_manager.py             ✅ Task and reminder system
+│   └── user_profile.py             👤 User personalization
+│
+├── 🧪 Testing & Setup
+│   ├── setup.sh                    🚀 Automated setup script
+│   ├── test_azure_simple.py        🔍 Simple Azure test (RUN THIS FIRST!)
+│   ├── test_azure.py               🎨 Detailed test with rich UI
+│   └── example_usage.py            💡 Code examples for developers
+│
+└── 📚 Documentation
+    ├── README.md                   📖 Main documentation
+    ├── QUICKSTART.md               ⚡ 5-minute quick start
+    ├── AZURE_SETUP.md              🔷 Azure OpenAI setup guide
+    ├── SETUP_COMPLETE.md           🎉 What was done + next steps
+    ├── FEATURES.md                 ✨ Complete feature list
+    └── PROJECT_STRUCTURE.txt       📋 This file!
+
+Data Files (Created on first run)
+==================================
+📁 data/
+├── conversation.json               💬 Chat history
+├── tasks.json                      ✅ Your tasks
+└── user_profile.json              👤 Your profile
+
+Key Features
+============
+✅ Dual AI Support: Azure OpenAI + Anthropic Claude
+✅ 4 Interaction Modes: Chatbot, Assistant, Motivation, Focus
+✅ Full Task Management: Priorities, due dates, tags, stats
+✅ Personal Memory: Remembers conversations and context
+✅ Beautiful CLI: Rich colors and formatting
+✅ Privacy First: All data stored locally
+
+Quick Commands
+==============
+Install:     pip3 install -r requirements.txt
+Test:        python3 test_azure_simple.py
+Run:         python3 nomi.py
+Quick chat:  python3 nomi.py "your message"
+Tasks:       python3 nomi.py --tasks
+Help:        python3 nomi.py --help
+
+Current Configuration
+=====================
+AI Provider:  Azure OpenAI ✓
+Model:        GPT-4o
+Endpoint:     https://facets-gpt4.openai.azure.com
+Deployment:   gpt-4o
+Status:       Configured and ready!
+
+Next Steps
+==========
+1. pip3 install -r requirements.txt
+2. python3 test_azure_simple.py
+3. python3 nomi.py
+
+Documentation to Read
+=====================
+🎉 SETUP_COMPLETE.md     - Start here! What was done + how to test
+🔷 AZURE_SETUP.md        - Detailed Azure OpenAI guide
+⚡ QUICKSTART.md         - 5-minute tutorial
+📖 README.md             - Full documentation
+✨ FEATURES.md           - Complete feature breakdown
