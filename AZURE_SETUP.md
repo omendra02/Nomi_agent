@@ -6,7 +6,7 @@ This guide will help you set up Nomi with Azure OpenAI instead of Anthropic's Cl
 
 Your Azure OpenAI credentials have been configured in the `.env` file:
 
-- **Endpoint**: `https://facets-gpt4.openai.azure.com`
+- **Endpoint**: `https://<>.openai.azure.com`
 - **Deployment**: `gpt-4o`
 - **API Version**: `2024-05-01-preview`
 - **Key**: Configured ✓
